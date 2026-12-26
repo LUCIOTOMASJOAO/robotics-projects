@@ -28,6 +28,13 @@ Another lesson: the Servo library uses Timer1, which disables PWM on pins 9 and 
 
 My first version was a 2WD robot with an L298N driver and two DC motors, built in our robotics lab. It follows the same idea and stops at about 20 cm.
 
+## Photos and videos
+
+This folder contains photos and short videos of both robots:
+
+- **4WD robot (built with a learner):** the files named "WhatsApp Image" and "WhatsApp Video" show the build and the robot being tested.
+- **2WD robot (first version):** the files `2wd1` to `2wd6` are photos and `2wd7` and `2wd8` are videos of the build and tests.
+
 ## Author
 
 Lúcio Tomás de Sousa João, Head of Robotics Department, Empoderando Moçambique.
